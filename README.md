@@ -1,3 +1,14 @@
+```
+   _____ _                 _        _____          _
+  / ____| |               | |      / ____|        | |
+ | |    | | __ _ _   _  __| | ___ | |     ___   __| | ___
+ | |    | |/ _` | | | |/ _` |/ _ \| |    / _ \ / _` |/ _ \
+ | |____| | (_| | |_| | (_| |  __/| |___| (_) | (_| |  __/
+  \_____|_|\__,_|\__,_|\__,_|\___| \_____\___/ \__,_|\___|
+
+          📋 Project Template for AI-Powered Development
+```
+
 # Claude Code Project Template
 
 A best-practices repository template for starting projects with Claude Code, based on recommendations from experienced users.
