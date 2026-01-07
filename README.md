@@ -2,6 +2,12 @@
 
 A best-practices repository template for starting projects with Claude Code, based on recommendations from experienced users.
 
+## Credits
+
+This template is based on insights and best practices shared by Sankalp Swami:
+- [My Claude Code Experience After 2 Weeks of Usage](https://sankalp.bearblog.dev/my-claude-code-experience-after-2-weeks-of-usage/)
+- [My Experience with Claude Code 2.0 and How to Get Better at Using Coding Agents](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents/)
+
 ## Repository Structure
 
 ```
@@ -190,4 +196,4 @@ When adding to this template:
 
 ## License
 
-[Choose your license]
+MIT License - see [LICENSE](LICENSE) file for details.
